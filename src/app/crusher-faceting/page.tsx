@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -6,7 +7,7 @@ import { Hammer, Gem, ArrowRight } from "lucide-react";
 export const metadata = pageMetadata("/crusher-faceting", {
   title: "Abyssal Lapidary Crusher, Pulverize Perk & Concave Faceting Guide",
   description:
-    "How to use and upgrade the Crusher in Abyssal Lapidary (Pulverize perk for diamond fragments & corundum, expanded batch capacity) and maximize gem Allure with concave cuts (Heart, Ginkgo, Crescent).",
+    "Fix a stuck Crusher after a batch, expand capacity from 45 to 105 kg and unlock 12 concave cuts in Abyssal Lapidary. Includes the Steam 1.0.6 fix.",
 });
 
 const FAQS = [
@@ -17,6 +18,10 @@ const FAQS = [
   {
     q: "Which faceting cuts increase gem Allure and value?",
     a: "Unlocking advanced concave cutting upgrades on the Faceting Table—such as Heart, Ginkgo, and Crescent cuts—helps maximize gem Allure and client payout.",
+  },
+  {
+    q: "How many concave cuts can I unlock?",
+    a: "The three upgrade tiers add four methods each, for twelve in total. Version 1.0.6 also adds a grooving step and 36 matching settings. Check the setting before committing a valuable stone.",
   },
 ];
 
@@ -30,13 +35,15 @@ export default function CrusherFacetingPage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#f59e0b]">Workshop Loop · Crusher · Faceting Table</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Crusher, Pulverize &amp; Faceting Guide
         </h1>
       </div>
+
+      <GuideContext path="/crusher-faceting" />
 
       <div className="grid gap-4 md:grid-cols-2">
         <section className="rounded-[22px] border p-6 space-y-2.5" style={cardStyle}>
@@ -47,7 +54,7 @@ export default function CrusherFacetingPage() {
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Recycle Waste Rock:</strong> Feed unwanted rocks and low-value geodes into the Crusher to keep inventory clean and recover materials.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Pulverize Perk:</strong> Breaks down high-tier stones (such as diamonds and rubies) into diamond fragments and corundum.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Dec 14 Patch Fixes:</strong> Official Steam patches expanded Crusher capacity and resolved early Crusher bugs.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Dec 14 Patch Fixes:</strong> Version 1.0.6 also fixes fragment collection and leftover ore after an early discard.</li>
           </ul>
         </section>
 
@@ -71,6 +78,11 @@ export default function CrusherFacetingPage() {
           Dec 14 Crusher Patch Notes
         </Link>
       </div>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/starter-guide">Getting started</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

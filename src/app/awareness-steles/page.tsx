@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -30,13 +31,15 @@ export default function AwarenessStelesPage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#ec4899]">Perception · Hallucinations · Side Stories</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Awareness, Hushstone &amp; Steles Guide
         </h1>
       </div>
+
+      <GuideContext path="/awareness-steles" />
 
       <div className="grid gap-4 md:grid-cols-2">
         <section className="rounded-[22px] border p-6 space-y-2.5" style={cardStyle}>
@@ -66,6 +69,12 @@ export default function AwarenessStelesPage() {
       <Link href="/endings" className="inline-flex items-center gap-1.5 rounded-full bg-[#a855f7] px-5 py-2.5 text-xs font-semibold text-white hover:opacity-90">
         See Full Coronation &amp; Secret Ending Steps <ArrowRight className="h-3.5 w-3.5" />
       </Link>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/starter-guide">Getting started</Link>
+        <Link className="underline underline-offset-2" href="/crusher-faceting">Crusher & faceting</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

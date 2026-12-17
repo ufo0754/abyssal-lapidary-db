@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import Link from "next/link";
 import { Crown, Hammer, Eye, Rocket, Monitor, Wrench } from "lucide-react";
 import { EndingsChecklist } from "@/components/EndingsChecklist";
@@ -17,6 +18,10 @@ const HOME_FAQS = [
     q: "What are the PC system requirements for Abyssal Lapidary?",
     a: "Official Steam minimum specs require Windows 10 64-bit, Intel Core i5-8400 or AMD Ryzen 5 2600, 8 GB RAM, GTX 1650 / GTX 1060 6GB / RX 570 (4 GB VRAM), DirectX 12, and 10 GB storage.",
   },
+  {
+    q: "Does this checklist unlock an ending in my game?",
+    a: "No. It remembers the steps you mark in this browser. Complete them in the game and keep your coronation save.",
+  },
 ];
 
 const HOME_FAQ_ENTITY = HOME_FAQS.map((f) => ({
@@ -29,9 +34,12 @@ const JSON_LD = [
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
+    "@id": SITE_CONFIG.url + "/#tool",
+    isPartOf: { "@id": SITE_CONFIG.url + "/#website" },
+    publisher: { "@id": SITE_CONFIG.url + "/#organization" },
     name: SITE_CONFIG.fullName,
     url: SITE_CONFIG.url,
-    applicationCategory: "GameApplication",
+    applicationCategory: "UtilitiesApplication",
     operatingSystem: "Any (Web Browser)",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     description: SITE_CONFIG.description,
@@ -55,7 +63,7 @@ const ICON_TILES = [
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 space-y-10">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
 
       {/* Icon-First Minimal Hero */}
       <section className="space-y-3 text-center">
@@ -97,6 +105,8 @@ export default function HomePage() {
       </section>
 
       <EndingsChecklist />
+
+      <GuideContext path="/" />
 
       <GuideFaq questions={HOME_FAQ_ENTITY} />
     </div>

@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   fullName: "Abyssal Lapidary DB — Endings Tracker, Crusher, Gems & Awareness Wiki",
   url: "https://www.abyssallapidarydb.com",
   description:
-    "Free interactive Endings & Coronation Checklist (Forget Me Not vs Boundless Black Pool), Crusher & Faceting guide, Awareness & Steles handbook, and official Steam patch notes for Abyssal Lapidary (Steam App ID 3797790).",
+    "Track both Abyssal Lapidary endings, recover a stuck Crusher job and check coronation saves with a free checklist, community guides and Steam patch links.",
   email: "hello@abyssallapidarydb.com",
   clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID ?? "",
   sameAs: (process.env.NEXT_PUBLIC_SAME_AS ?? "")

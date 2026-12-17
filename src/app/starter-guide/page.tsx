@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -14,6 +15,10 @@ const FAQS = [
     q: "What is the core gameplay loop in Abyssal Lapidary?",
     a: "Examine raw ore with your loupe, strip away waste rock, cut precise facets on the wheel, and set polished gems into custom jewellery for increasingly strange Fathomholm clients while managing Awareness and exploring Vermilion House.",
   },
+  {
+    q: "Can I change the jewellery design I am editing?",
+    a: "Save your current design before leaving the editor. Once it is saved, discard the active edits to switch designs without losing the saved version.",
+  },
 ];
 
 const JSON_LD = {
@@ -26,13 +31,15 @@ export default function StarterGuidePage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#14b8a6]">Vermilion House · First-Hour Checklist</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Abyssal Lapidary Beginner Starter Guide
         </h1>
       </div>
+
+      <GuideContext path="/starter-guide" />
 
       <section className="rounded-[22px] border p-6 space-y-3" style={cardStyle}>
         <div className="flex items-center gap-2">
@@ -56,6 +63,11 @@ export default function StarterGuidePage() {
           Both Endings Walkthrough
         </Link>
       </div>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/awareness-steles">Awareness & steles</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>

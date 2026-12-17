@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -18,6 +19,10 @@ const FAQS = [
     q: "How do I see both endings in a single playthrough?",
     a: "Confirming attendance for the coronation automatically creates an 'Eve of the Coronation' save file. Complete both the Pigment Master and Master Perfumer side stories beforehand, then reload that save to view both endings.",
   },
+  {
+    q: "What if the second ending still does not trigger?",
+    a: "Check for version 1.0.6 or later before retrying. If a side story was incomplete when you accepted the invitation, return to an earlier save to finish it.",
+  },
 ];
 
 const JSON_LD = {
@@ -30,16 +35,18 @@ export default function EndingsPage() {
   const cardStyle: React.CSSProperties = { backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" };
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 space-y-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <div className="space-y-2">
         <p className="text-xs font-semibold text-[#a855f7]">Coronation · Secret Ending · Post-Game</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Abyssal Lapidary All Endings Guide
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Unlock both <em>The Boundless Black Pool</em> and the post-game secret ending <em>Forget Me Not</em> without replaying from scratch.
+          Spoilers for both endings, including The Boundless Black Pool.
         </p>
       </div>
+
+      <GuideContext path="/endings" />
 
       <div className="grid gap-4 md:grid-cols-2">
         <section className="rounded-[22px] border p-6 space-y-2.5" style={cardStyle}>
@@ -84,6 +91,11 @@ export default function EndingsPage() {
           Awareness, Hushstone &amp; Black Steles
         </Link>
       </div>
+
+      <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/patch-notes">Patch notes</Link>
+      </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
     </div>
