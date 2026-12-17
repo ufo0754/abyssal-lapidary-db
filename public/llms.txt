@@ -1,0 +1,12 @@
+# Abyssal Lapidary DB (https://www.abyssallapidarydb.com)
+
+> Unofficial interactive Endings & Coronation Checklist, Crusher & Faceting Guide, Awareness & Steles Handbook, and Patch Notes Wiki for **Abyssal Lapidary** (by Light Worm / XD, Steam App ID 3797790, released December 9, 2026).
+
+## Core Tools & Guides
+- **Interactive Endings & Coronation Readiness Checklist**: https://www.abyssallapidarydb.com/
+- **All Endings Guide (Forget Me Not Secret Ending & Boundless Black Pool)**: https://www.abyssallapidarydb.com/endings
+- **Crusher, Pulverize & Concave Faceting Guide**: https://www.abyssallapidarydb.com/crusher-faceting
+- **Awareness (Perception), Purification Spike, Hushstone & Steles**: https://www.abyssallapidarydb.com/awareness-steles
+- **Vermilion House Beginner Starter Guide**: https://www.abyssallapidarydb.com/starter-guide
+- **PC System Requirements (Official Steam Specs)**: https://www.abyssallapidarydb.com/system-requirements
+- **Official Patch Notes & Known Issues (Dec 10–17, 2026)**: https://www.abyssallapidarydb.com/patch-notes
