@@ -11,6 +11,8 @@
 - [Getting started](https://www.abyssallapidarydb.com/starter-guide): Inspect the stone before trimming it. If the jewellery editor will not let you switch designs, save the current design first, then discard the active edits to leave editing mode.
 - [PC requirements](https://www.abyssallapidarydb.com/system-requirements): Abyssal Lapidary needs 8 GB RAM and 10 GB free space. Steam recommends 16 GB RAM, while both configurations require DirectX 12.
 - [Patch notes](https://www.abyssallapidarydb.com/patch-notes): Version 1.0.6 addresses three common blockers: starting another Crusher job, triggering Ending 2 and progressing the Coronation Crown conversation with the Assembly Buyer.
+- [Achievements checklist](https://www.abyssallapidarydb.com/achievements): Interactive browser-saved checklist covering key milestones across Abyssal Lapidary's 31 Steam achievements, including missable endings, Crusher, Perfumer, Pigment Master, and shop progression.
+- [Steam Deck & saves](https://www.abyssallapidarydb.com/steam-deck-saves): Steam Deck compatibility notes (Steam Cloud saves, trackpad/mouse emulation, virtual keyboard) and V1.0.6 save-protection tips for the Eve of the Coronation backup.
 
 ## Sources and corrections
 

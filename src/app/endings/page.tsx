@@ -95,6 +95,8 @@ export default function EndingsPage() {
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold">Related guides</span>
         <Link className="underline underline-offset-2" href="/patch-notes">Patch notes</Link>
+        <Link className="underline underline-offset-2" href="/achievements">Achievements checklist</Link>
+        <Link className="underline underline-offset-2" href="/steam-deck-saves">Steam Deck &amp; saves</Link>
       </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />

@@ -73,6 +73,8 @@ export default function PatchNotesPage() {
         <span className="font-semibold">Related guides</span>
         <Link className="underline underline-offset-2" href="/crusher-faceting">Crusher & faceting</Link>
         <Link className="underline underline-offset-2" href="/endings">Endings</Link>
+        <Link className="underline underline-offset-2" href="/achievements">Achievements</Link>
+        <Link className="underline underline-offset-2" href="/steam-deck-saves">Steam Deck &amp; saves</Link>
         <Link className="underline underline-offset-2" href="/system-requirements">PC requirements</Link>
       </nav>
 

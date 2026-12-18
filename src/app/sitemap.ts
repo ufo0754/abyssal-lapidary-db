@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/starter-guide`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/system-requirements`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/patch-notes`, lastModified: "2026-12-18", changeFrequency: "daily", priority: 0.9 },
+    { url: `${base}/achievements`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.9 },
+    { url: `${base}/steam-deck-saves`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.85 },
     { url: `${base}/about`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.4 },
     { url: `${base}/privacy`, lastModified: "2026-12-17", changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/terms`, lastModified: "2026-12-17", changeFrequency: "monthly", priority: 0.3 },
