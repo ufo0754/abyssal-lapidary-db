@@ -56,4 +56,20 @@ export const guides = {
       ["Earlier fixes", "https://store.steampowered.com/news/app/3797790/view/716798261583676126"],
     ],
   },
+  "/achievements": {
+    label: "Achievements",
+    answer: "Abyssal Lapidary has 31 official Steam achievements (App 3797790). Complete both side stories before the coronation so you can reload the automatic Eve of the Coronation save and unlock both ending achievements in one run.",
+    sources: [
+      ["Steam store achievements", "https://store.steampowered.com/app/3797790/"],
+      ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
+    ],
+  },
+  "/steam-deck-saves": {
+    label: "Steam Deck & saves",
+    answer: "Abyssal Lapidary supports Steam Cloud saves across PC and Steam Deck. Keep your automatic Eve of the Coronation save intact, update to V1.0.6+ for the Ending 2 and Ore Workbench fixes, and use Steam Deck's Quick Access Menu to adjust controller layouts or open the virtual keyboard.",
+    sources: [
+      ["Steam store page", "https://store.steampowered.com/app/3797790/"],
+      ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
+    ],
+  },
 } as const;

@@ -1,3 +1,4 @@
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -41,6 +42,8 @@ export default function SteamDeckSavesPage() {
           Steam Deck Controls, Cloud Saves &amp; Bug Fixes
         </h1>
       </div>
+
+      <GuideContext path="/steam-deck-saves" />
 
       <div className="grid gap-4 md:grid-cols-3">
         <section className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>

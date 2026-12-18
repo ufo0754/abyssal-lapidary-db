@@ -1,4 +1,5 @@
 import { AchievementChecklist } from "@/components/AchievementChecklist";
+import { GuideContext } from "@/components/GuideContext";
 import { GuideFaq } from "@/components/GuideFaq";
 import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
@@ -36,10 +37,9 @@ export default function AchievementsPage() {
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
           Abyssal Lapidary Achievements Guide
         </h1>
-        <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Track guild licences, both coronation endings, and key workshop milestones without missing post-game triggers.
-        </p>
       </div>
+
+      <GuideContext path="/achievements" />
 
       <AchievementChecklist />
 
