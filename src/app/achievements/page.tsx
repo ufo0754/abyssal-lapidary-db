@@ -8,7 +8,7 @@ import { ArrowRight } from "lucide-react";
 export const metadata = pageMetadata("/achievements", {
   title: "Abyssal Lapidary Achievements Guide (31 Steam Trophies & Endings Tracker)",
   description:
-    "Track Abyssal Lapidary's 31 official Steam achievements (App 3797790): Silver/Gold/Quartz Licences, The Boundless Black Pool, Forget Me Not secret ending, and community-reported secret interactions.",
+    "Track 12 key milestones from Abyssal Lapidary's 31 Steam achievements (App 3797790), including Silver/Gold/Quartz licences, The Boundless Black Pool, and Forget Me Not secret ending.",
 });
 
 const FAQS = [
