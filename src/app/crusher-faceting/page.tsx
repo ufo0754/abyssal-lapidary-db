@@ -54,7 +54,7 @@ export default function CrusherFacetingPage() {
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Recycle Waste Rock:</strong> Feed unwanted rocks and low-value geodes into the Crusher to keep inventory clean and recover materials.</li>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Pulverize Perk:</strong> Breaks down high-tier stones (such as diamonds and rubies) into diamond fragments and corundum.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Dec 14 Patch Fixes:</strong> Version 1.0.6 also fixes fragment collection and leftover ore after an early discard.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>V1.0.7 &amp; V1.0.6 Patch Fixes:</strong> Version 1.0.7 (Dec 18) fixed crushed ore failing to enter storage when double-clicking &ldquo;Collect Crushed Ore&rdquo; and raw stones getting stuck on the Faceting Table; Version 1.0.6 fixed fragment collection and leftover ore after an early discard.</li>
           </ul>
         </section>
 
@@ -74,8 +74,11 @@ export default function CrusherFacetingPage() {
         <Link href="/awareness-steles" className="inline-flex items-center gap-1.5 rounded-full bg-[#a855f7] px-5 py-2.5 text-xs font-semibold text-white hover:opacity-90">
           Awareness &amp; Purification Spike <ArrowRight className="h-3.5 w-3.5" />
         </Link>
+        <Link href="/gems-jewelry-buffs" className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>
+          Gems, Hardness &amp; Jewelry Buffs
+        </Link>
         <Link href="/patch-notes" className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold" style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>
-          Dec 14 Crusher Patch Notes
+          V1.0.7 &amp; V1.0.6 Patch Notes
         </Link>
       </div>
 

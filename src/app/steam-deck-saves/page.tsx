@@ -56,17 +56,17 @@ export default function SteamDeckSavesPage() {
 
         <section className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>
           <Gamepad2 className="h-5 w-5 text-[#a855f7]" />
-          <h2 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>Steam Deck Layout Tips</h2>
+          <h2 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>Steam Deck &amp; Controller Roadmap</h2>
           <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            Open Steam Deck&apos;s Quick Access Menu to tweak pointer sensitivity or load a community controller preset, and use the touchscreen/virtual keyboard for text fields.
+            Light Worm&apos;s Dec 17 roadmap confirmed native Controller &amp; Steam Deck support is in active development. In the meantime, tweak pointer sensitivity or community layouts via Quick Access Menu and use the virtual keyboard for text fields.
           </p>
         </section>
 
         <section className="rounded-[22px] border p-5 space-y-2.5" style={cardStyle}>
           <Wrench className="h-5 w-5 text-[#30d158]" />
-          <h2 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>V1.0.6 Critical Fixes</h2>
+          <h2 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>V1.0.7 &amp; V1.0.6 Critical Fixes</h2>
           <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            The Dec 14 V1.0.6 patch fixed the second ending failing to trigger, Ore Workbench &amp; Crusher issues, and the Assembly Buyer quest block.
+            Dec 18 V1.0.7 cut RAM/VRAM &amp; disk usage, fixed Steam-connection stutters, and added a &ldquo;Return to Main Menu&rdquo; cancel button for slow save loads (building on V1.0.6&apos;s Ending 2 &amp; Ore Workbench fixes).
           </p>
         </section>
       </div>

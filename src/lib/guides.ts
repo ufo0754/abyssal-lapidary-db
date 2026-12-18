@@ -19,8 +19,9 @@ export const guides = {
   },
   "/crusher-faceting": {
     label: "Crusher & faceting",
-    answer: "Crusher stuck after a batch? Update Abyssal Lapidary to at least 1.0.6 and select “Prepare a New Crushing Job”. The capacity upgrade adds 60 kg to the original 45 kg, for a total of 105 kg.",
+    answer: "Crusher stuck or crushed ore not entering storage? Update to V1.0.7 (Dec 18, 2026), which fixes double-clicking 'Collect Crushed Ore', raw stones getting stuck at the Faceting Table, and builds on V1.0.6's 105 kg capacity upgrade.",
     sources: [
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
       ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
       ["Community upgrade guide", "https://wikily.gg/abyssal-lapidary/house-upgrades/crusher"],
     ],
@@ -50,26 +51,36 @@ export const guides = {
   },
   "/patch-notes": {
     label: "Patch notes",
-    answer: "Version 1.0.6 addresses three common blockers: starting another Crusher job, triggering Ending 2 and progressing the Coronation Crown conversation with the Assembly Buyer.",
+    answer: "Version 1.0.7 (Dec 18, 2026) adds Storeroom and Codex ore filters, reduces RAM/VRAM and disk usage, adds 7 SFX sliders and Y-axis inversion, lets you withdraw drawer money for Guild Dues, and fixes Crusher collection, Faceting Table softlocks, Hauyne bonuses, and achievement resets.",
     sources: [
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
+      ["150k roadmap post", "https://store.steampowered.com/news/app/3797790/view/392539724814745629"],
       ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
-      ["Earlier fixes", "https://store.steampowered.com/news/app/3797790/view/716798261583676126"],
+    ],
+  },
+  "/gems-jewelry-buffs": {
+    label: "Gems & jewelry buffs",
+    answer: "Inspect every raw stone with your head loupe before cutting, match point chisels vs. gouges to material hardness and toughness, and slot faceted gems into wearable jewelry for passive workshop buffs. V1.0.7 adds Codex/Storeroom ore filters, improves cut previews, and fixes older-save Hauyne gem bonuses.",
+    sources: [
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
+      ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
     ],
   },
   "/achievements": {
     label: "Achievements",
-    answer: "Abyssal Lapidary has 31 official Steam achievements (App 3797790). Complete both side stories before the coronation so you can reload the automatic Eve of the Coronation save and unlock both ending achievements in one run.",
+    answer: "Abyssal Lapidary has 31 official Steam achievements (App 3797790). Complete both side stories before the coronation so you can reload the automatic Eve of the Coronation save and unlock both ending achievements in one run. V1.0.7 also fixed achievements failing to re-unlock after a reset.",
     sources: [
       ["Steam store achievements", "https://store.steampowered.com/app/3797790/"],
-      ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
     ],
   },
   "/steam-deck-saves": {
     label: "Steam Deck & saves",
-    answer: "Abyssal Lapidary supports Steam Cloud saves across PC and Steam Deck. Keep your automatic Eve of the Coronation save intact, update to V1.0.6+ for the Ending 2 and Ore Workbench fixes, and use Steam Deck's Quick Access Menu to adjust controller layouts or open the virtual keyboard.",
+    answer: "Abyssal Lapidary supports Steam Cloud saves, and Light Worm confirmed official Controller & Steam Deck support is in active development (Dec 17 roadmap). V1.0.7 reduces RAM/VRAM usage, fixes Steam-connection stutters, and adds a 'Return to Main Menu' cancel button for slow save loads.",
     sources: [
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
+      ["150k roadmap post", "https://store.steampowered.com/news/app/3797790/view/392539724814745629"],
       ["Steam store page", "https://store.steampowered.com/app/3797790/"],
-      ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
     ],
   },
 } as const;

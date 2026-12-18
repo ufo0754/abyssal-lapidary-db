@@ -5,12 +5,16 @@ import { pageMetadata } from "@/lib/page-metadata";
 import { ExternalLink } from "lucide-react";
 
 export const metadata = pageMetadata("/patch-notes", {
-  title: "Abyssal Lapidary Patch Notes (Dec 2026): Crusher Fixes, Quest Block & Milestones",
+  title: "Abyssal Lapidary Patch Notes (Dec 2026): V1.0.7 Ore Filters, V1.0.6 Crusher & Roadmap",
   description:
-    "Track official Steam updates for Abyssal Lapidary (App ID 3797790): Dec 17 150,000 Lapidaries milestone, Dec 14 Crusher Fixes & Assembly Buyer Quest Block, Dec 11 Fixes & Known Issues FAQ.",
+    "Track official Steam updates for Abyssal Lapidary (App ID 3797790): Dec 18 V1.0.7 (Storeroom/Codex ore filters, RAM/VRAM optimization, Crusher & Hauyne fixes), Dec 17 150k roadmap (Steam Deck/Controller in dev), and Dec 14 V1.0.6.",
 });
 
 const FAQS = [
+  {
+    q: "What changed in Abyssal Lapidary Patch V1.0.7 (Dec 18, 2026)?",
+    a: "V1.0.7 added Storeroom and Codex ore filters (by name, colour family, and gem grade), reduced RAM/VRAM and disk usage, added 7 SFX sliders and Invert Mouse Y-Axis, let players withdraw drawer money for Guild Dues, added a cancel button for slow save loads, and fixed Crusher double-click collection, Faceting Table softlocks, Hauyne gem bonuses, and achievement re-unlocking after reset.",
+  },
   {
     q: "How do I update Abyssal Lapidary to fix the Crusher and Assembly Buyer quest block?",
     a: "Restart Steam to download the Dec 14, 2026 official patch (and any newer hotfixes) automatically from Steam. Never download unofficial patch archives.",
@@ -28,7 +32,8 @@ const JSON_LD = {
 };
 
 const UPDATES = [
-  { source: "https://store.steampowered.com/news/app/3797790/view/392539724814745629", date: "Dec 17, 2026", title: "150,000 Lapidaries Have Joined the Vermilion House!", note: "Light Worm reported more than 150,000 copies sold during launch week." },
+  { source: "https://store.steampowered.com/news/app/3797790/view/392539724814746111", date: "Dec 18, 2026", title: "December 18 Patch (V1.0.7): Ore Filters & Memory Performance Optimisation", note: "Added Storeroom & Codex ore filters, reduced RAM/VRAM & install size, added 7 SFX sliders + Invert Y-Axis, drawer withdrawal for Guild Dues, cancel slow save loads, and fixed Crusher double-click storage, Faceting Table softlocks, Hauyne bonuses, Relic payments, and achievement resets." },
+  { source: "https://store.steampowered.com/news/app/3797790/view/392539724814745629", date: "Dec 17, 2026", title: "150,000 Lapidaries Have Joined the Vermilion House! (Roadmap)", note: "Light Worm reported 150,000+ copies sold in launch week and confirmed Controller & Steam Deck support in active development, VRAM optimization, expanded mod support, and future jewelry display showcases." },
   { source: "https://store.steampowered.com/news/app/3797790/view/716798261583677061", date: "Dec 14, 2026", title: "Dec. 14 Patch: Crusher Fixes + Assembly Buyer Quest Block", note: "Version 1.0.6 fixes the blocked Crusher queue, the second ending and the Assembly Buyer dialogue. It also adds concave cuts and a protected coronation save." },
   { source: "https://store.steampowered.com/news/app/3797790/view/716798261583676126", date: "Dec 11, 2026", title: "Dec. 11 Patch: Fixes & Known Issues FAQ", note: "Version 1.0.5 covers launch issues and achievement fixes. The subsequent 1.0.6 patch addresses the Crusher and second ending." },
   { source: "https://store.steampowered.com/news/app/3797790/view/716798169982173231", date: "Dec 9–10, 2026", title: "Official Steam Launch ($17.99 / 12% Launch Discount)", note: "Full release on Steam PC (App ID 3797790)." },
@@ -71,6 +76,7 @@ export default function PatchNotesPage() {
 
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/gems-jewelry-buffs">Gems &amp; jewelry buffs</Link>
         <Link className="underline underline-offset-2" href="/crusher-faceting">Crusher & faceting</Link>
         <Link className="underline underline-offset-2" href="/endings">Endings</Link>
         <Link className="underline underline-offset-2" href="/achievements">Achievements</Link>

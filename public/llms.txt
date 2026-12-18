@@ -6,11 +6,12 @@
 
 - [Endings checklist](https://www.abyssallapidarydb.com/): Track both side stories before the coronation. Progress stays in this browser.
 - [Endings](https://www.abyssallapidarydb.com/endings): For Forget Me Not, finish both side stories before accepting the coronation invitation, then choose “Go home” three times. Version 1.0.6 fixes a bug that could block the second ending and protects the pre-ceremony save.
-- [Crusher & faceting](https://www.abyssallapidarydb.com/crusher-faceting): Crusher stuck after a batch? Update Abyssal Lapidary to at least 1.0.6 and select “Prepare a New Crushing Job”. The capacity upgrade adds 60 kg to the original 45 kg, for a total of 105 kg.
+- [Crusher & faceting](https://www.abyssallapidarydb.com/crusher-faceting): Crusher stuck or ore not entering storage? Update to V1.0.7 (Dec 18, 2026) to fix double-clicking 'Collect Crushed Ore' and Faceting Table softlocks; builds on V1.0.6's 105 kg capacity upgrade.
+- [Gems & jewelry buffs](https://www.abyssallapidarydb.com/gems-jewelry-buffs): V1.0.7 Storeroom & Codex ore filters, chisel hardness/toughness matching, wearable jewelry passive buffs, and Hauyne bonus & Guild Dues drawer fixes.
 - [Awareness & steles](https://www.abyssallapidarydb.com/awareness-steles): If the Perfumer quest is missing a scent, check the black stele in the cave. The Purification Spike blueprint added in 1.0.6 is a separate workshop unlock.
 - [Getting started](https://www.abyssallapidarydb.com/starter-guide): Inspect the stone before trimming it. If the jewellery editor will not let you switch designs, save the current design first, then discard the active edits to leave editing mode.
 - [PC requirements](https://www.abyssallapidarydb.com/system-requirements): Abyssal Lapidary needs 8 GB RAM and 10 GB free space. Steam recommends 16 GB RAM, while both configurations require DirectX 12.
-- [Patch notes](https://www.abyssallapidarydb.com/patch-notes): Version 1.0.6 addresses three common blockers: starting another Crusher job, triggering Ending 2 and progressing the Coronation Crown conversation with the Assembly Buyer.
+- [Patch notes](https://www.abyssallapidarydb.com/patch-notes): Version 1.0.7 (Dec 18, 2026) adds Storeroom/Codex ore filters, cuts RAM/VRAM usage, fixes Crusher/Faceting/Hauyne/achievement reset bugs, and follows the Dec 17 150k roadmap (Controller & Steam Deck support in dev) and V1.0.6 fixes.
 - [Achievements checklist](https://www.abyssallapidarydb.com/achievements): Interactive browser-saved checklist covering key milestones across Abyssal Lapidary's 31 Steam achievements, including missable endings, Crusher, Perfumer, Pigment Master, and shop progression.
 - [Steam Deck & saves](https://www.abyssallapidarydb.com/steam-deck-saves): Steam Deck compatibility notes (Steam Cloud saves, trackpad/mouse emulation, virtual keyboard) and V1.0.6 save-protection tips for the Eve of the Coronation backup.
 
