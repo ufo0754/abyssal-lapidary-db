@@ -79,7 +79,8 @@ export default function EndingsPage() {
       <div className="flex items-start gap-2.5 rounded-2xl border p-4 text-xs" style={cardStyle}>
         <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#f59e0b]" />
         <p style={{ color: "var(--ap-muted)" }}>
-          <strong style={{ color: "var(--ap-text)" }}>Safe Save Tip:</strong> Confirming attendance auto-creates an <code>Eve of the Coronation</code> save—keep it so you can test both endings safely.
+          <strong style={{ color: "var(--ap-text)" }}>Coronation Trigger &amp; Crown Requirements:</strong>{" "}
+          Endings trigger after registering your <strong>Diamond Licence</strong> and resolving the cat&apos;s disappearance into &ldquo;The Hole.&rdquo; Community walkthroughs note the Assembly Buyer&apos;s coronation crown requires a <strong>Main Stone of Gem Level 8+</strong>, <strong>Exquisite</strong> quality, and an <strong>Ornate/Balanced</strong> design. Confirming attendance auto-creates an <code>Eve of the Coronation</code> save—keep it to unlock both endings safely.
         </p>
       </div>
 
