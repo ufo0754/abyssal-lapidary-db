@@ -7,10 +7,14 @@ import { Eye, Sparkles, ArrowRight } from "lucide-react";
 export const metadata = pageMetadata("/awareness-steles", {
   title: "Abyssal Lapidary Awareness (Perception), Purification Spike, Hushstone & Steles",
   description:
-    "How Awareness (Perception) triggers hallucinations in Abyssal Lapidary, how to manage it with the Purification Spike blueprint, and why Black Steles matter for the Master Perfumer side story.",
+    "How Awareness (Perception) triggers hallucinations in Abyssal Lapidary, Purification Spike management, Black Steles for the Master Perfumer quest, and community-documented Unity Stele & Catalyst Stele processing rites.",
 });
 
 const FAQS = [
+  {
+    q: "How do the Unity Stele and Catalyst Stele work in Abyssal Lapidary?",
+    a: "Community guides describe two processing steles: the Unity Stele (reportedly activated with a Point-cut Diamond) grows additional smaller crystals out of an existing rare specimen such as Crude Hushstone, while the Catalyst Stele combines multiple input stones into a transformed mineral output (community testing notes output weights capping around ~93g).",
+  },
   {
     q: "What happens when Awareness / Perception gets high in Abyssal Lapidary?",
     a: "Handling anomalous abyssal minerals raises Awareness, causing hallucinations, visual glitches, whispers, and approaching footsteps inside Vermilion House. Pace dark-stone work and craft purifying tools like the Purification Spike blueprint to keep your workshop manageable.",
@@ -65,6 +69,26 @@ export default function AwarenessStelesPage() {
           </ul>
         </section>
       </div>
+
+      <section className="rounded-[22px] border p-6 space-y-3" style={cardStyle}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+          Stele Rites: Unity Stele &amp; Catalyst Stele (Community-Documented Mechanics)
+        </h2>
+        <div className="grid gap-4 md:grid-cols-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <div className="space-y-1.5">
+            <p className="font-semibold" style={{ color: "var(--ap-text)" }}>Unity Stele (Specimen Multiplication)</p>
+            <p>
+              Feed a rare specimen—such as <strong>Crude Hushstone</strong>—into the Unity Stele to grow additional smaller crystals from it. Community walkthroughs report that activating the Unity Stele requires a high-tier key stone such as a <strong>Diamond cut in a Point</strong>.
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="font-semibold" style={{ color: "var(--ap-text)" }}>Catalyst Stele (Stone Transformation)</p>
+            <p>
+              Acts as a &ldquo;black box&rdquo; combiner taking multiple input stones to produce a transformed mineral output. Community tests note output weights typically cap around <strong>~93g</strong>, while feeding higher-tier stones improves grade results.
+            </p>
+          </div>
+        </div>
+      </section>
 
       <Link href="/endings" className="inline-flex items-center gap-1.5 rounded-full bg-[#a855f7] px-5 py-2.5 text-xs font-semibold text-white hover:opacity-90">
         See Full Coronation &amp; Secret Ending Steps <ArrowRight className="h-3.5 w-3.5" />

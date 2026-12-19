@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/endings`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/crusher-faceting`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/gems-jewelry-buffs`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.95 },
-    { url: `${base}/awareness-steles`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.9 },
+    { url: `${base}/awareness-steles`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/starter-guide`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/system-requirements`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/patch-notes`, lastModified: "2026-12-18", changeFrequency: "daily", priority: 0.9 },
