@@ -17,7 +17,7 @@ const FAQS = [
   },
   {
     q: "How do I see both endings in a single playthrough?",
-    a: "Confirming attendance for the coronation automatically creates an 'Eve of the Coronation' save file. Complete both the Pigment Master and Master Perfumer side stories beforehand, then reload that save to view both endings.",
+    a: "Create a manual save right before confirming the coronation invitation after finishing both the Pigment Master and Master Perfumer side stories. Confirming attendance also auto-creates an 'Eve of the Coronation' save file, so you can reload to unlock both endings safely in one run.",
   },
   {
     q: "What if the second ending still does not trigger?",
@@ -68,19 +68,60 @@ export default function EndingsPage() {
               Ending 2: Forget Me Not (Secret + Post-Game)
             </h2>
           </div>
-          <ol className="space-y-1.5 text-xs leading-relaxed list-decimal pl-4" style={{ color: "var(--ap-muted)" }}>
-            <li><strong style={{ color: "var(--ap-text)" }}>Pigment Master:</strong> Finish the Shrine Teal gem commission and accept the color mark in the Great Library.</li>
-            <li><strong style={{ color: "var(--ap-text)" }}>Master Perfumer:</strong> Collect all 3 scents, including the scent from the black stele inside the cave.</li>
-            <li><strong style={{ color: "var(--ap-text)" }}>On the Throne:</strong> Repeatedly reject &ldquo;Stay on the throne&rdquo; and choose <strong style={{ color: "var(--ap-text)" }}>&ldquo;Go home&rdquo; three times</strong> to wake back in Vermilion House with Awareness reset to 0.</li>
-          </ol>
+          <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+            Requires finishing both side stories <strong style={{ color: "var(--ap-text)" }}>before confirming the coronation invitation</strong>, then resisting the throne three times. Your Awareness resets to 0, you wake safely in Vermilion House, credits roll, and <strong style={{ color: "var(--ap-text)" }}>you can keep playing</strong> afterward.
+          </p>
         </section>
       </div>
+
+      <section className="rounded-[22px] border p-6 space-y-5" style={cardStyle}>
+        <div className="space-y-1">
+          <h2 className="text-lg font-semibold" style={{ color: "var(--ap-text)" }}>
+            Step-by-Step: How to Unlock &ldquo;Forget Me Not&rdquo;
+          </h2>
+          <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+            Complete both prerequisites <strong style={{ color: "var(--ap-text)" }}>before</strong> you confirm the coronation invitation—otherwise the throne loop locks you into the default ending.
+          </p>
+        </div>
+
+        <div className="space-y-3">
+          <h3 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>
+            1. Prerequisites (Before Confirming the Coronation Invitation)
+          </h3>
+          <ol className="space-y-2 text-xs leading-relaxed list-decimal pl-5" style={{ color: "var(--ap-muted)" }}>
+            <li>
+              <strong style={{ color: "var(--ap-text)" }}>Pigment Master:</strong> After completing the <strong style={{ color: "var(--ap-text)" }}>Shrine Teal</strong> gem commission, accept the color mark offered by the Great Library Pigment Master by <strong style={{ color: "var(--ap-text)" }}>holding out your finger</strong>.
+            </li>
+            <li>
+              <strong style={{ color: "var(--ap-text)" }}>Master Perfumer:</strong> Collect all <strong style={{ color: "var(--ap-text)" }}>3 scents</strong> from separate locations, including the hidden scent at the <strong style={{ color: "var(--ap-text)" }}>black stele in the cave</strong>.
+            </li>
+          </ol>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>
+            2. Throne Dialogue Trigger
+          </h3>
+          <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+            When you accept the crown and sink into the throne, select <strong style={{ color: "var(--ap-text)" }}>&ldquo;Go home&rdquo;</strong>. The game loops the prompt to tempt you to stay—<strong style={{ color: "var(--ap-text)" }}>keep choosing &ldquo;Go home&rdquo; three times</strong> to break free from the throne.
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="text-sm font-semibold" style={{ color: "var(--ap-text)" }}>
+            3. Outcome &amp; Save Tip
+          </h3>
+          <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+            Your <strong style={{ color: "var(--ap-text)" }}>Awareness resets to 0</strong>, you wake safely in <strong style={{ color: "var(--ap-text)" }}>Vermilion House</strong>, the credits roll, and <strong style={{ color: "var(--ap-text)" }}>you can keep playing</strong> (unlike the default <em>The Boundless Black Pool</em> ending, which returns you to the main menu). We recommend creating a <strong style={{ color: "var(--ap-text)" }}>manual save right before confirming the coronation invitation</strong> so you can unlock both endings in a single playthrough.
+          </p>
+        </div>
+      </section>
 
       <div className="flex items-start gap-2.5 rounded-2xl border p-4 text-xs" style={cardStyle}>
         <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#f59e0b]" />
         <p style={{ color: "var(--ap-muted)" }}>
           <strong style={{ color: "var(--ap-text)" }}>Coronation Trigger &amp; Crown Requirements:</strong>{" "}
-          Endings trigger after registering your <strong>Diamond Licence</strong> and resolving the cat&apos;s disappearance into &ldquo;The Hole.&rdquo; Community walkthroughs note the Assembly Buyer&apos;s coronation crown requires a <strong>Main Stone of Gem Level 8+</strong>, <strong>Exquisite</strong> quality, and an <strong>Ornate/Balanced</strong> design. Confirming attendance auto-creates an <code>Eve of the Coronation</code> save—keep it to unlock both endings safely.
+          Endings trigger after registering your <strong>Diamond Licence</strong> and resolving the cat&apos;s disappearance into &ldquo;The Hole.&rdquo; Community walkthroughs note the Assembly Buyer&apos;s coronation crown requires a <strong>Main Stone of Gem Level 8+</strong>, <strong>Exquisite</strong> quality, and an <strong>Ornate/Balanced</strong> design. Confirming attendance also auto-creates an <code>Eve of the Coronation</code> save—keep both your manual pre-confirmation save and this auto-save to unlock both endings safely.
         </p>
       </div>
 

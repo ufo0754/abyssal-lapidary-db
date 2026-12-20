@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-19";
+export const reviewedOn = "2026-12-20";
 
 export const guides = {
   "/": {
@@ -11,7 +11,7 @@ export const guides = {
   },
   "/endings": {
     label: "Endings",
-    answer: "For Forget Me Not, finish both side stories before accepting the coronation invitation, then choose “Go home” three times. Version 1.0.6 fixes a bug that could block the second ending and protects the pre-ceremony save.",
+    answer: "For Forget Me Not, complete both side stories before confirming the coronation invitation (accept the Pigment Master's color mark and collect all 3 Master Perfumer scents, including the cave black stele), then choose “Go home” three times on the throne to keep playing in post-game. Version 1.0.6 fixes a bug that could block the second ending and protects the pre-ceremony save.",
     sources: [
       ["Community endings guide", "https://wikily.gg/abyssal-lapidary/endings"],
       ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],
