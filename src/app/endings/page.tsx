@@ -42,11 +42,13 @@ export default function EndingsPage() {
           Abyssal Lapidary All Endings Guide
         </h1>
         <p className="text-sm" style={{ color: "var(--ap-muted)" }}>
-          Spoilers for both endings, including The Boundless Black Pool.
+          Choose when to reveal the names, requirements and outcomes of both endings.
         </p>
       </div>
 
-      <GuideContext path="/endings" />
+      <details className="story-gate space-y-6">
+        <summary>Show the full walkthrough with spoilers</summary>
+        <GuideContext path="/endings" />
 
       <div className="grid gap-4 md:grid-cols-2">
         <section className="rounded-[22px] border p-6 space-y-2.5" style={cardStyle}>
@@ -142,6 +144,7 @@ export default function EndingsPage() {
       </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />
+      </details>
     </div>
   );
 }

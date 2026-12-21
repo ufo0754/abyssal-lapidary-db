@@ -52,3 +52,73 @@ body {
 ::selection {
   background-color: rgba(48, 209, 88, 0.25);
 }
+
+.cover {
+  position: relative; isolation: isolate; overflow: hidden;
+  border: 1px solid var(--ap-border); padding: 24px 32px;
+  background: var(--panel); border-radius: var(--corners);
+}
+.cover::after {
+  content: ""; position: absolute; z-index: -1; inset: 0;
+  background: var(--art) no-repeat right center / auto 100%;
+  mask-image: linear-gradient(90deg,transparent 43%,black 64%);
+}
+.cover p { font: 600 11px/1.5 var(--font-geist-mono),monospace; text-transform: uppercase; letter-spacing: .16em; color:var(--ink); }
+.cover h1 { font-size: clamp(34px, 4.4vw, 52px); line-height: 1.05; margin: 9px 0 18px; letter-spacing: -.035em; }
+.cover a, .reveal, .story-gate > summary {
+  display:inline-flex; align-items:center; gap:16px; font-size:14px; font-weight:650; padding: 0 16px;
+  min-height:42px; border-radius:var(--button-radius); background:var(--ink); color:var(--field-ink); cursor:pointer;
+}
+.cover a:hover,.reveal:hover {filter:brightness(1.12)}
+.launchers {display:grid; gap:8px}
+.guide-tile {
+  background:var(--ap-surface); border:1px solid var(--ap-border); border-radius:var(--corners);
+  display:flex; align-items:center; justify-content:center; gap:10px; padding:15px 4px; font-size:14px; font-weight:600;
+}
+.guide-tile svg {color:var(--ink)}
+.guide-tile:hover {background:var(--ap-surface-hover); border-color:var(--ink)}
+:is(#tracker,#planner){scroll-margin-top:80px}
+button:not(:disabled),summary {cursor:pointer}
+button:disabled {opacity:.48}
+:focus-visible {outline:2px solid var(--ink);outline-offset:3px}
+::selection {background-color:color-mix(in srgb,var(--ink) 28%,transparent)}
+main p.text-xs {font-size:14px;line-height:1.55}
+@media(max-width:760px){
+  .cover {padding:18px 16px}
+  .cover p {font-size:10px;letter-spacing:.1em}
+  .cover::after {background-position:right -50px center; background-size:auto 78%;mask-image:linear-gradient(90deg,transparent 48%, black 74%)}
+  .cover h1 {max-width:60%;font-size:clamp(27px,7.5vw,36px)}
+  .guide-tile {font-size:12px;gap:6px}
+  .launchers {gap:6px}
+}
+
+:root {
+  --ap-bg:#100c19; --ap-surface:#21192f; --ap-surface-hover:#342448; --ap-recessed:#191225;
+  --ap-text:#fff6e9; --ap-muted:#c5b8d5; --ap-accent:#cea8ff; --ap-nav-bg:#100c19ed; --ap-footer-bg:#150e20;
+  --ap-border:#c8a4ef33; --ink:#f6d297; --field-ink:#2d193b; --panel:linear-gradient(115deg,#2e1c42,#21162f);
+  --art:url('/cut-stone.svg'); --corners:16px; --button-radius:24px;
+}
+:root[data-theme=light] {--ap-bg:#fcf8ff;--ap-surface:#fff;--ap-muted:#655471;--ap-text:#301d3d;--ink:#754490;--field-ink:white;--panel:#f2e6ff;--ap-accent:#6e358c}
+.atelier h1, main h2, main h1 {font-family:Georgia,serif; font-weight:500}
+.atelier h2{font-size:clamp(20px,3vw,25px)}
+.atelier .launchers{grid-template-columns:repeat(6,1fr)}
+.atelier .guide-tile{flex-direction:column;gap:6px;border-radius:12px}
+.atelier .guide-tile svg {color:var(--ap-accent)}
+#tracker progress {width:100%;height:6px;display:block;accent-color:var(--ap-accent)}
+#tracker button[aria-pressed]:hover{border-color:var(--ap-accent)!important}
+#tracker button {min-height:40px}
+.reveal {background:transparent;color:var(--ink);border:1px solid var(--ink)}
+#tracker button[aria-pressed=true]:not(.reveal){border-color:var(--ap-accent)!important}
+.story-gate[open]>summary::before{content:"−"}
+.story-gate:not([open])>summary::before{content:"+"}
+@media(max-width:760px){
+  .atelier .launchers{grid-template-columns:repeat(3,1fr)}
+  .atelier .guide-tile {padding:10px 2px}
+  #tracker button span.text-xs {font-size:14px}
+}
+
+.atelier .cover {background:radial-gradient(ellipse at 80% 50%,#4b2b61,transparent 52%),linear-gradient(120deg,#2f1947,#191025);--ink:#f6d297;--field-ink:#2d193b;color:#fff6e9}
+#tracker progress {appearance:none;border:0;border-radius:8px;background:var(--ap-recessed);overflow:hidden}
+#tracker progress::-webkit-progress-bar {background:var(--ap-recessed)}
+#tracker progress::-webkit-progress-value {background:linear-gradient(90deg,#9462e6,#d9a6ea);border-radius:8px}
+#tracker progress::-moz-progress-bar {background:#9462e6}

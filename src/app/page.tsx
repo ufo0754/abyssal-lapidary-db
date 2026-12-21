@@ -52,63 +52,43 @@ const JSON_LD = [
 ];
 
 const ICON_TILES = [
-  { href: "/endings", icon: Crown, color: "#a855f7", label: "Endings", badge: "2" },
-  { href: "/crusher-faceting", icon: Hammer, color: "#f59e0b", label: "Crusher", badge: "💎" },
-  { href: "/awareness-steles", icon: Eye, color: "#ec4899", label: "Awareness", badge: "👁️" },
-  { href: "/starter-guide", icon: Rocket, color: "#14b8a6", label: "Starter", badge: "Guide" },
-  { href: "/system-requirements", icon: Monitor, color: "#38bdf8", label: "PC Specs", badge: "10 GB" },
-  { href: "/patch-notes", icon: Wrench, color: "#30d158", label: "Patches", badge: "NEW" },
+  { href: "/endings", icon: Crown, label: "Endings" },
+  { href: "/crusher-faceting", icon: Hammer, label: "Crusher" },
+  { href: "/awareness-steles", icon: Eye, label: "Awareness" },
+  { href: "/starter-guide", icon: Rocket, label: "Starter" },
+  { href: "/system-requirements", icon: Monitor, label: "PC Specs" },
+  { href: "/patch-notes", icon: Wrench, label: "Patches" },
 ];
 
 export default function HomePage() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 space-y-10">
+    <div className="mx-auto max-w-5xl atelier px-4 py-5 sm:px-6 sm:py-7 space-y-5">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
 
       {/* Icon-First Minimal Hero */}
-      <section className="space-y-3 text-center">
-        <h1 className="text-3xl font-semibold tracking-tight sm:text-5xl" style={{ color: "var(--ap-text)" }}>
-          Abyssal Lapidary DB.
-        </h1>
-        <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold" style={{ color: "var(--ap-muted)" }}>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>💎 Gems &amp; Cuts</span>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>👑 2 Endings</span>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>👁️ Awareness</span>
-          <span className="rounded-full border px-3 py-1" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}>🎮 Steam</span>
-        </div>
+      <section className="cover">
+        <p>The lapidary’s field journal</p>
+        <h1>Abyssal Lapidary DB.</h1>
+        <a href="#tracker">Ending tracker <span aria-hidden="true">↓</span></a>
       </section>
 
       {/* Clean 6-Tile Universal Icon Launcher */}
-      <section aria-label="Abyssal Lapidary Guides" className="grid grid-cols-3 gap-2.5 sm:grid-cols-6">
+      <section aria-label="Abyssal Lapidary Guides" className="launchers">
         {ICON_TILES.map((item) => {
           const Icon = item.icon;
           return (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="group flex flex-col items-center justify-center gap-2 rounded-[22px] border p-3.5 text-center transition-all hover:scale-[1.02]"
-              style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)" }}
-            >
-              <span
-                className="flex h-11 w-11 items-center justify-center rounded-2xl border transition-transform group-hover:-translate-y-0.5"
-                style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)", color: item.color }}
-              >
-                <Icon className="h-5 w-5" />
-              </span>
-              <span className="text-xs font-semibold" style={{ color: "var(--ap-text)" }}>{item.label}</span>
-              <span className="rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{ backgroundColor: "var(--ap-recessed)", color: "var(--ap-muted)" }}>
-                {item.badge}
-              </span>
+            <Link key={item.href} href={item.href} className="guide-tile">
+              <Icon size={19} aria-hidden="true" />
+              <span>{item.label}</span>
             </Link>
           );
         })}
       </section>
 
-      <EndingsChecklist />
-
-      <GuideContext path="/" />
-
-      <GuideFaq questions={HOME_FAQ_ENTITY} />
+      <EndingsChecklist>
+        <GuideContext path="/" />
+        <GuideFaq questions={HOME_FAQ_ENTITY} />
+      </EndingsChecklist>
     </div>
   );
 }
