@@ -12,11 +12,5 @@ export const SITE_CONFIG = {
     .filter(Boolean) as readonly string[],
   steamAppId: "3797790",
   indexNowKey: "5e9b3a7d2c1f4086b5e3d9a2c8f4b105",
-  sisterSites: [
-    { name: "Dirt Town DB", url: "https://www.dirttowndb.com" },
-    { name: "Defilade DB", url: "https://www.defiladedb.com" },
-    { name: "DataCenter Tycoon DB", url: "https://www.datacentertycoondb.com" },
-    { name: "Galaxy Unwritten DB", url: "https://www.galaxyunwrittendb.com" },
-    { name: "BankShot Daily", url: "https://www.bankshotdaily.com" },
-  ],
+  sisterSites: [] as { name: string; url: string }[],
 };

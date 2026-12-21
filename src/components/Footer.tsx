@@ -16,14 +16,16 @@ export function Footer() {
             <Link href="/contact" className="hover:underline">Contact</Link>
           </div>
         </div>
-        <div className="flex flex-wrap items-center gap-3 border-t pt-4 text-[11px]" style={{ borderColor: "var(--ap-border)" }}>
-          <span>Sister Guides:</span>
-          {SITE_CONFIG.sisterSites.map((s) => (
-            <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" className="hover:underline">
-              {s.name}
-            </a>
-          ))}
-        </div>
+        {SITE_CONFIG.sisterSites.length > 0 && (
+          <div className="flex flex-wrap items-center gap-3 border-t pt-4 text-[11px]" style={{ borderColor: "var(--ap-border)" }}>
+            <span>Sister Guides:</span>
+            {SITE_CONFIG.sisterSites.map((s) => (
+              <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                {s.name}
+              </a>
+            ))}
+          </div>
+        )}
       </div>
     </footer>
   );
