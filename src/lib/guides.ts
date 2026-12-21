@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-20";
+export const reviewedOn = "2026-12-21";
 
 export const guides = {
   "/": {
@@ -28,7 +28,7 @@ export const guides = {
   },
   "/awareness-steles": {
     label: "Awareness & steles",
-    answer: "If the Perfumer quest is missing a scent, inspect the Black Stele in the cave. For late-game Stele Rites, community guides report using the Unity Stele (activated with a Point-cut Diamond) to grow extra rare crystals like Crude Hushstone, and the Catalyst Stele to combine multiple stones (capped around ~93g). Craft the Purification Spike to keep Awareness in check.",
+    answer: "Order Hushstone from the Mineral Hunter (Special menu) at Quartz Licence; if it rolls Crude, re-order on hunter refresh or grow extra crystals on the Unity Stele (Point-cut Diamond). Wearing Hushstone causes Hearing Loss, while an Ordinary+ Hushstone in iron pays 130% for the Satin-White Lady commission. Inspect the cave Black Stele for the Perfumer scent and craft the Purification Spike to manage Awareness.",
     sources: [
       ["Community endings guide", "https://wikily.gg/abyssal-lapidary/endings"],
       ["Steam patch 1.0.6", "https://store.steampowered.com/news/app/3797790/view/716798261583677061"],

@@ -7,10 +7,18 @@ import { Eye, Sparkles, ArrowRight } from "lucide-react";
 export const metadata = pageMetadata("/awareness-steles", {
   title: "Abyssal Lapidary Awareness (Perception), Purification Spike, Hushstone & Steles",
   description:
-    "How Awareness (Perception) triggers hallucinations in Abyssal Lapidary, Purification Spike management, Black Steles for the Master Perfumer quest, and community-documented Unity Stele & Catalyst Stele processing rites.",
+    "How to get Hushstone in Abyssal Lapidary (Mineral Hunter at Quartz Licence), fix Crude Hushstone with the Unity Stele, Satin-White Lady commission (130% payout), Hearing Loss effect, plus Awareness & Black Steles.",
 });
 
 const FAQS = [
+  {
+    q: "How do you get Hushstone in Abyssal Lapidary, and what if you get Crude quality?",
+    a: "Hushstone ('a mineral that steals sound') can be requested under the Special section of the Mineral Hunter once you reach the Quartz Licence. Because the Mineral Hunter's stock is RNG-based, getting a Crude Hushstone is common: wait for the hunter to return/refresh (or schedule their arrival) to order another, or grow additional Hushstone crystals on the upstairs Unity Stele to roll a higher-quality piece.",
+  },
+  {
+    q: "What does Hushstone do in jewelry and what is the Satin-White Lady commission?",
+    a: "When faceted and set into wearable jewelry, Hushstone inflicts Hearing Loss rather than a positive stat buff (similar to other sensory-penalty stones like Blindman's Candle). For the Satin-White Lady commission, craft an iron piece set with an Ordinary or better Hushstone to earn a 130% payout of base value.",
+  },
   {
     q: "How do the Unity Stele and Catalyst Stele work in Abyssal Lapidary?",
     a: "Community guides describe two processing steles: the Unity Stele (reportedly activated with a Point-cut Diamond) grows additional smaller crystals out of an existing rare specimen such as Crude Hushstone, while the Catalyst Stele combines multiple input stones into a transformed mineral output (community testing notes output weights capping around ~93g).",
@@ -65,10 +73,30 @@ export default function AwarenessStelesPage() {
           </div>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• <strong style={{ color: "var(--ap-text)" }}>Black Steles:</strong> Explore hidden caves and sealed chambers around Fathomholm to locate Black Steles tied to the Master Perfumer questline.</li>
-            <li>• <strong style={{ color: "var(--ap-text)" }}>Hushstone &amp; Rare Ores:</strong> Handle rare anomalous specimens carefully so workshop conditions stay stable while pursuing strange high-reputation clients.</li>
+            <li>• <strong style={{ color: "var(--ap-text)" }}>Hushstone (&ldquo;a mineral that steals sound&rdquo;):</strong> Unlocked via the <strong style={{ color: "var(--ap-text)" }}>Mineral Hunter&apos;s Special orders</strong> at <strong style={{ color: "var(--ap-text)" }}>Quartz Licence</strong>; inflicts <strong style={{ color: "var(--ap-text)" }}>Hearing Loss</strong> when worn in jewelry.</li>
           </ul>
         </section>
       </div>
+
+      <section className="rounded-[22px] border p-6 space-y-3" style={cardStyle}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+          Hushstone Guide: How to Get It, Crude Quality Fix &amp; Satin-White Lady Commission
+        </h2>
+        <div className="grid gap-4 md:grid-cols-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <div className="space-y-1.5">
+            <p className="font-semibold" style={{ color: "var(--ap-text)" }}>1. Acquisition &amp; Fixing &ldquo;Crude&rdquo; Hushstone</p>
+            <p>
+              Order Hushstone from the <strong>Mineral Hunter</strong> under the <strong>Special</strong> request menu after reaching the <strong>Quartz Licence</strong>. Because hunter requests roll random quality, receiving a <em>Crude</em> piece is a common roadblock: either wait/schedule the Mineral Hunter to refresh for another order, or place your Crude Hushstone on the upstairs <strong>Unity Stele</strong> to grow extra crystals and roll Ordinary+ quality.
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="font-semibold" style={{ color: "var(--ap-text)" }}>2. Satin-White Lady Commission &amp; Sensory Penalty</p>
+            <p>
+              The <strong>Satin-White Lady</strong> commission asks for an <strong>iron piece</strong> set with an <strong>Ordinary or better Hushstone</strong> and pays <strong>130%</strong> of base value—always check quality at the workbench before cutting (inspect first with your Head Loupe via <code>F</code>). Unlike positive jewelry buffs, wearing faceted Hushstone causes <strong>Hearing Loss</strong> (similar to Blindman&apos;s Candle and Chromophages).
+            </p>
+          </div>
+        </div>
+      </section>
 
       <section className="rounded-[22px] border p-6 space-y-3" style={cardStyle}>
         <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
@@ -98,6 +126,7 @@ export default function AwarenessStelesPage() {
         <span className="font-semibold">Related guides</span>
         <Link className="underline underline-offset-2" href="/starter-guide">Getting started</Link>
         <Link className="underline underline-offset-2" href="/crusher-faceting">Crusher & faceting</Link>
+        <Link className="underline underline-offset-2" href="/gems-jewelry-buffs">Gems &amp; jewelry buffs</Link>
       </nav>
 
       <GuideFaq questions={JSON_LD.mainEntity} />

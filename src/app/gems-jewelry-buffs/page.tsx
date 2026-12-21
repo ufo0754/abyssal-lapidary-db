@@ -100,7 +100,11 @@ export default function GemsJewelryBuffsPage() {
             Wearable Jewelry Buffs &amp; Balance
           </h2>
           <p className="text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-            Slotting faceted gems into rings, necklaces, crowns, and earrings grants passive modifiers affecting processing speed, tool durability, XP gain, sale prices, or mental awareness. V1.0.7 adjusted Balance evaluation on necklaces, crowns, and earrings, improved cut previews, and fixed older-save Hauyne gem bonuses.
+            Slotting faceted gems into rings, necklaces, crowns, and earrings grants passive modifiers affecting processing speed, tool durability, XP gain, sale prices, or mental awareness. Note that anomalous stones like{" "}
+            <Link href="/awareness-steles" className="underline font-medium">
+              Hushstone
+            </Link>{" "}
+            inflict sensory penalties (Hearing Loss) rather than positive buffs. V1.0.7 adjusted Balance evaluation on necklaces, crowns, and earrings, improved cut previews, and fixed older-save Hauyne gem bonuses.
           </p>
         </section>
 
