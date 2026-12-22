@@ -134,6 +134,20 @@ export default function GemsJewelryBuffsPage() {
           Full V1.0.7 Patch Notes
         </Link>
         <Link
+          href="/hushstone-guide"
+          className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          Dedicated Hushstone Guide
+        </Link>
+        <Link
+          href="/commissions-auctions"
+          className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold"
+          style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
+        >
+          Commissions &amp; Auctions
+        </Link>
+        <Link
           href="/achievements"
           className="inline-flex items-center gap-1.5 rounded-full border px-5 py-2.5 text-xs font-semibold"
           style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}

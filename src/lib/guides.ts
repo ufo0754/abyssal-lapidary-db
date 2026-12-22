@@ -1,4 +1,4 @@
-export const reviewedOn = "2026-12-21";
+export const reviewedOn = "2026-12-22";
 
 export const guides = {
   "/": {
@@ -81,6 +81,30 @@ export const guides = {
       ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
       ["150k roadmap post", "https://store.steampowered.com/news/app/3797790/view/392539724814745629"],
       ["Steam store page", "https://store.steampowered.com/app/3797790/"],
+    ],
+  },
+  "/hushstone-guide": {
+    label: "Hushstone guide",
+    answer: "Hushstone (community-documented Hardness 4, Toughness 4, Grade 3, base value 2.2) unlocks via the Mineral Hunter Special menu at Quartz Licence. Turn Pulverizing OFF before using the Crusher, re-roll Crude stones via hunter refresh or the Unity Stele, and craft an iron piece with Ordinary+ Hushstone for the 130% Satin-White Lady commission.",
+    sources: [
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
+      ["Community endings guide", "https://wikily.gg/abyssal-lapidary/endings"],
+    ],
+  },
+  "/metal-cube-locked-rooms": {
+    label: "Locked rooms & Metal Cube",
+    answer: "Reach the Gold Licence and speak to the Mason to unlock all three sealed doors in Vermilion House (Jewellery Bench, Resting Room, 2F Storeroom). Upgrade your Point Chisel to Hardness 3+ to carve the pulsing Metal Cube (Hardness 4 / Toughness 1), pull out the Colossal Atlas relic with pliers, and report to Oliver.",
+    sources: [
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
+      ["Steam store page", "https://store.steampowered.com/app/3797790/"],
+    ],
+  },
+  "/commissions-auctions": {
+    label: "Commissions & auctions",
+    answer: "Read every commission brief before trimming or crushing stones, prioritize Allure to unlock higher-tier patrons, and save giant high-grade gems for Auctions. If the jewellery editor locks design switching, save the current design first, then discard active edits to leave edit mode.",
+    sources: [
+      ["Steam troubleshooting FAQ", "https://store.steampowered.com/news/app/3797790/view/716798261583676126"],
+      ["Steam patch V1.0.7", "https://store.steampowered.com/news/app/3797790/view/392539724814746111"],
     ],
   },
 } as const;

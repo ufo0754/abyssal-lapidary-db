@@ -124,6 +124,8 @@ export default function AwarenessStelesPage() {
 
       <nav aria-label="Related guides" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <span className="font-semibold">Related guides</span>
+        <Link className="underline underline-offset-2" href="/hushstone-guide">Hushstone guide</Link>
+        <Link className="underline underline-offset-2" href="/metal-cube-locked-rooms">Locked rooms &amp; Metal Cube</Link>
         <Link className="underline underline-offset-2" href="/starter-guide">Getting started</Link>
         <Link className="underline underline-offset-2" href="/crusher-faceting">Crusher & faceting</Link>
         <Link className="underline underline-offset-2" href="/gems-jewelry-buffs">Gems &amp; jewelry buffs</Link>

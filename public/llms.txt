@@ -14,6 +14,9 @@
 - [Patch notes](https://www.abyssallapidarydb.com/patch-notes): Version 1.0.7 (Dec 18, 2026) adds Storeroom/Codex ore filters, cuts RAM/VRAM usage, fixes Crusher/Faceting/Hauyne/achievement reset bugs, and follows the Dec 17 150k roadmap (Controller & Steam Deck support in dev) and V1.0.6 fixes.
 - [Achievements checklist](https://www.abyssallapidarydb.com/achievements): Interactive browser-saved checklist covering key milestones across Abyssal Lapidary's 31 Steam achievements, including missable endings, Crusher, Perfumer, Pigment Master, and shop progression.
 - [Steam Deck & saves](https://www.abyssallapidarydb.com/steam-deck-saves): Steam Deck compatibility notes (Steam Cloud saves, trackpad/mouse emulation, virtual keyboard) and V1.0.6 save-protection tips for the Eve of the Coronation backup.
+- [Hushstone guide](https://www.abyssallapidarydb.com/hushstone-guide): Dedicated Hushstone reference covering Hardness 4 / Toughness 4 stats, Quartz Licence Mineral Hunter order, Crusher Pulverizing warning, Unity Stele reroll, Hearing Loss +1 effect, and 130% Satin-White Lady commission.
+- [Locked rooms & Metal Cube](https://www.abyssallapidarydb.com/metal-cube-locked-rooms): Gold Licence and Mason unlock steps for all three Vermilion House sealed doors, plus cracking the 2F pulsing Metal Cube with a Hardness 3+ Point Chisel to extract the Colossal Atlas relic for Oliver.
+- [Commissions & auctions](https://www.abyssallapidarydb.com/commissions-auctions): Protecting commission gems from Crusher Pulverizing, prioritizing Allure over raw cash, holding giant high-grade gems for Auctions, and saving before discarding edits to exit the jewellery editor.
 
 ## Sources and corrections
 
