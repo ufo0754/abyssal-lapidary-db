@@ -5,7 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE_CONFIG.url.replace(/\/$/, "");
   // Update dates only when the page content or tool changes materially.
   return [
-    { url: `${base}/`, lastModified: "2026-12-21", changeFrequency: "daily", priority: 1.0 },
+    { url: `${base}/`, lastModified: "2026-12-23", changeFrequency: "daily", priority: 1.0 },
     { url: `${base}/endings`, lastModified: "2026-12-21", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/crusher-faceting`, lastModified: "2026-12-18", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/gems-jewelry-buffs`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.95 },

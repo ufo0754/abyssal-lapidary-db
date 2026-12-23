@@ -122,3 +122,19 @@ main p.text-xs {font-size:14px;line-height:1.55}
 #tracker progress::-webkit-progress-bar {background:var(--ap-recessed)}
 #tracker progress::-webkit-progress-value {background:linear-gradient(90deg,#9462e6,#d9a6ea);border-radius:8px}
 #tracker progress::-moz-progress-bar {background:#9462e6}
+
+.cover .cover-purpose {
+  max-width: 48%;
+  margin: -6px 0 16px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.45;
+  text-transform: none;
+  letter-spacing: normal;
+}
+@media (max-width: 760px) {
+  .cover .cover-purpose { max-width: 68%; font-size: 13px; }
+  .cover::after { mask-image: linear-gradient(90deg, transparent 50%, #0004 66%, black 82%); }
+}

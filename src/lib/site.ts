@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   description:
     "Track both Abyssal Lapidary endings, recover a stuck Crusher job and check coronation saves with a free checklist, community guides and Steam patch links.",
   email: "hello@abyssallapidarydb.com",
-  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID ?? "",
+  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID || "zxmflls0cc",
   sameAs: (process.env.NEXT_PUBLIC_SAME_AS ?? "")
     .split(",")
     .map((u) => u.trim())

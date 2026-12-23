@@ -69,6 +69,7 @@ export default function HomePage() {
       <section className="cover">
         <p>The lapidary’s field journal</p>
         <h1>Abyssal Lapidary DB.</h1>
+        <p className="cover-purpose">Track your progress toward secret endings. Reveal hints only when you need them.</p>
         <a href="#tracker">Ending tracker <span aria-hidden="true">↓</span></a>
       </section>
 

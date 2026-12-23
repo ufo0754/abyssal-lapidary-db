@@ -1,5 +1,7 @@
 "use client";
 
+import { trackGoal } from "./AnalyticsEvents";
+
 import { useEffect, useState } from "react";
 import { CheckCircle2, Circle, RotateCcw, Crown } from "lucide-react";
 
@@ -56,6 +58,7 @@ export function EndingsChecklist({ children }: { children?: React.ReactNode }) {
   }, []);
 
   const toggle = (id: string) => {
+    if (!checked[id]) trackGoal("ending_step_completed");
     setChecked((prev) => {
       const next = { ...prev, [id]: !prev[id] };
       try {
@@ -94,7 +97,7 @@ export function EndingsChecklist({ children }: { children?: React.ReactNode }) {
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <button type="button" aria-pressed={reveal} onClick={() => setReveal(!reveal)} className="reveal">
+          <button type="button" aria-pressed={reveal} data-track="reveal_spoilers" onClick={() => setReveal(!reveal)} className="reveal">
             {reveal ? "Hide spoilers" : "Reveal spoilers"}
           </button>
           {reveal && <span
@@ -108,7 +111,7 @@ export function EndingsChecklist({ children }: { children?: React.ReactNode }) {
           </span>}
           <button
             type="button"
-            onClick={() => { if (window.confirm("Reset all four checklist steps?")) reset(); }} disabled={!doneCount}
+            data-skip-track onClick={() => { if (window.confirm("Reset all four checklist steps?")) reset(); }} disabled={!doneCount}
             className="inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium hover:opacity-80"
             style={{ borderColor: "var(--ap-border)", color: "var(--ap-muted)" }}
           >
@@ -126,7 +129,7 @@ export function EndingsChecklist({ children }: { children?: React.ReactNode }) {
               key={s.id}
               type="button"
               aria-pressed={isDone}
-              onClick={() => toggle(s.id)}
+              data-track="ending_step" onClick={() => toggle(s.id)}
               className="flex w-full items-start gap-3 rounded-2xl border p-4 text-left transition hover:opacity-95"
               style={{
                 backgroundColor: "var(--ap-recessed)",
