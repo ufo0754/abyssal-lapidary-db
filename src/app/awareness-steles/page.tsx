@@ -21,7 +21,11 @@ const FAQS = [
   },
   {
     q: "How do the Unity Stele and Catalyst Stele work in Abyssal Lapidary?",
-    a: "Community guides describe two processing steles: the Unity Stele (reportedly activated with a Point-cut Diamond) grows additional smaller crystals out of an existing rare specimen such as Crude Hushstone, while the Catalyst Stele combines multiple input stones into a transformed mineral output (community testing notes output weights capping around ~93g).",
+    a: "Community guides describe two processing steles on the second floor of Vermilion House: the Unity Stele (activated with a Point-cut Diamond after reading its note) clones an existing rare specimen such as Crude Hushstone into three smaller crystals. The Catalyst Stele (activated with a Hexagonal Step-cut Benitoite after unlocking Additional Cuts III and its manuscript note) transforms multiple low-impurity (< 5% impurity) input stones into a single mineral inside accretion host rock—and is the only known source for all four Nostalgite entries needed for the Book of Stones 100% Codex achievement.",
+  },
+  {
+    q: "Why is my Codex text garbled or scrambled in Abyssal Lapidary?",
+    a: "Garbled or scrambled Codex text means your Awareness (Perception) is too high. Pet a cat, step away from anomalous abyssal commissions to lower stress, and go to bed to clear your head before attempting high-precision cuts.",
   },
   {
     q: "What happens when Awareness / Perception gets high in Abyssal Lapidary?",
@@ -61,7 +65,8 @@ export default function AwarenessStelesPage() {
           </div>
           <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
             <li>• Working anomalous crimson-veined and abyssal minerals steadily raises Awareness/Perception.</li>
-            <li>• High Awareness triggers screen anomalies, whispers, shapes inside stones, and footsteps in empty rooms.</li>
+            <li>• High Awareness triggers screen anomalies, whispers, shapes inside stones, footsteps in empty rooms, and <strong style={{ color: "var(--ap-text)" }}>garbled Codex text</strong>.</li>
+            <li>• To clear garbled Codex entries, <strong style={{ color: "var(--ap-text)" }}>pet a cat</strong>, reduce stress, and go to bed before attempting high-precision cuts.</li>
             <li>• Unlock and craft the <strong style={{ color: "var(--ap-text)" }}>Purification Spike</strong> blueprint and pace abyssal commissions to avoid getting overwhelmed.</li>
           </ul>
         </section>
@@ -112,7 +117,7 @@ export default function AwarenessStelesPage() {
           <div className="space-y-1.5">
             <p className="font-semibold" style={{ color: "var(--ap-text)" }}>Catalyst Stele (Stone Transformation)</p>
             <p>
-              Acts as a &ldquo;black box&rdquo; combiner taking multiple input stones to produce a transformed mineral output. Community tests note output weights typically cap around <strong>~93g</strong>, while feeding higher-tier stones improves grade results.
+              Activated with a <strong>Hexagonal Step-cut Benitoite</strong> (after unlocking <em>Additional Cuts III</em> and reading its manuscript note). Acts as a transformation engine taking multiple input stones (keep ore below <strong>5% impurity</strong>) to produce a single mineral inside accretion host rock. Community tests note output weights typically cap around <strong>~93g</strong>, and it is the <strong>only known source for all 4 Nostalgite entries</strong> required for the <em>Book of Stones</em> 100% Codex achievement.
             </p>
           </div>
         </div>

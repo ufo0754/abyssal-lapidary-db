@@ -16,6 +16,14 @@ const FAQS = [
     a: "Examine raw ore with your loupe, strip away waste rock, cut precise facets on the wheel, and set polished gems into custom jewellery for increasingly strange Fathomholm clients while managing Awareness and exploring Vermilion House.",
   },
   {
+    q: "How do I calibrate chisels and gouges without shattering gems?",
+    a: "Always inspect raw ore with your Head Loupe (F key) first, then match tool Hardness and Toughness to the surrounding waste rock—not the inner gem. Follow the 2-tier gap golden rule so tools clear outer rock while showing Invalid on the core gem, and switch from a rigid chisel to a gouge when host rock has low toughness.",
+  },
+  {
+    q: "Should I upgrade my shop licence as soon as possible?",
+    a: "No. Walk-in merchant stock scales dynamically with your highest active licence tier, so upgrading too fast makes low-tier minerals harder to source for late commissions that still request basic gems like a Peridot ring. Keep cheap base gems stocked and repair surface wear before auctioning or selling to multiply final value.",
+  },
+  {
     q: "Can I change the jewellery design I am editing?",
     a: "Save your current design before leaving the editor. Once it is saved, discard the active edits to switch designs without losing the saved version.",
   },
@@ -53,6 +61,26 @@ export default function StarterGuidePage() {
           <li><strong style={{ color: "var(--ap-text)" }}>Watch Your Awareness:</strong> Pace dark abyssal commissions until you have purifying tools ready.</li>
           <li><strong style={{ color: "var(--ap-text)" }}>Do Not Rush the Coronation:</strong> Complete Pigment Master &amp; Master Perfumer side stories first if you want post-game play.</li>
         </ol>
+      </section>
+
+      <section className="rounded-[22px] border p-6 space-y-3" style={cardStyle}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
+          Tool Calibration (2-Tier Rule) &amp; License Pacing Tips
+        </h2>
+        <div className="grid gap-4 md:grid-cols-2 text-xs leading-relaxed" style={{ color: "var(--ap-muted)" }}>
+          <div className="space-y-1.5">
+            <p className="font-semibold" style={{ color: "var(--ap-text)" }}>Head Loupe (F) &amp; 2-Tier Extraction Rule</p>
+            <p>
+              Equip your <strong>Head Loupe (<code>F</code>)</strong> before buying or cutting rough ore. Always match extraction tools to the surrounding <strong>waste rock</strong>, not the inner gem, keeping a <strong>2-tier gap</strong> so tools strip outer stone while displaying <em>Invalid</em> on the core. When host rock has low toughness, switch from a rigid chisel to a <strong>gouge</strong> to avoid fracturing rare rough.
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="font-semibold" style={{ color: "var(--ap-text)" }}>Do Not Rush Your Licence Tier</p>
+            <p>
+              Walk-in merchant stock scales up with your highest active licence, which can make basic ores scarce even though late clients still request cheap pieces such as a <strong>Peridot ring</strong>. Keep inexpensive base gems on hand, deliver commissions via the reception hatch, and <strong>repair surface wear before selling or auctioning</strong> to multiply final payout.
+            </p>
+          </div>
+        </div>
       </section>
 
       <div className="flex flex-wrap gap-3">
