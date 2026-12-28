@@ -53,6 +53,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             }}
           />
         )}
+        <script defer src="https://www.pvuv.ai/f.js" data-site="WGJQyzf2" data-api="https://in.pvuv.ai" />
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col antialiased`}>
         <script
